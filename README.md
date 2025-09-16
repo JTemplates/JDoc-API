@@ -48,21 +48,44 @@ npm run dev
 jdoc-api/
 ├── app/                 # Next.js app directory
 ├── components/          # React components
-│   ├── ui/             # Reusable UI components
-│   └── api-documentation.tsx # Main documentation component
 ├── config/             # API documentation configurations
-│   ├── example-auth.ts         # Authentication endpoint
-│   ├── example-get-users.ts    # GET users endpoint
-│   ├── example-post-users.ts   # POST users endpoint
-│   ├── example-put-users.ts    # PUT users endpoint
-│   ├── example-patch-users.ts  # PATCH users endpoint
-│   ├── example-delete-users.ts # DELETE users endpoint
-│   ├── get-started.ts          # Getting started content
-│   └── configuration-files.ts  # Configuration documentation
-├── hooks/              # Custom React hooks
-├── lib/                # Utility functions
-└── styles/             # Global styles
+│   ├── example-auth.ts          # Authentication endpoint
+│   ├── example-get-users.ts     # GET users endpoint
+│   ├── example-post-users.ts    # POST users endpoint
+│   ├── example-put-users.ts     # PUT users endpoint
+│   ├── example-patch-users.ts   # PATCH users endpoint
+│   ├── example-delete-users.ts  # DELETE users endpoint
+│   ├── example-file-upload.ts   # File upload with validation
+│   ├── example-search-api.ts    # Advanced search with filters
+│   ├── example-webhook.ts       # Webhook configuration
+│   ├── example-pagination-api.ts # Advanced pagination examples
+│   ├── get-started.ts           # Getting started content
+│   ├── documentation-guide.ts   # Documentation guide
+│   └── configuration-files.ts   # Configuration documentation
 ```
+
+## 📚 Available Examples
+
+JDoc-API includes comprehensive examples for different API patterns and use cases:
+
+### Core CRUD Operations
+- **Authentication** (`example-auth.ts`) - User authentication with JWT tokens
+- **GET Users** (`example-get-users.ts`) - Retrieve users with pagination
+- **POST Users** (`example-post-users.ts`) - Create new users with validation
+- **PUT Users** (`example-put-users.ts`) - Update entire user records
+- **PATCH Users** (`example-patch-users.ts`) - Partial user updates
+- **DELETE Users** (`example-delete-users.ts`) - Remove users from system
+
+### Advanced Features
+- **File Upload** (`example-file-upload.ts`) - File upload with validation, size limits, and metadata
+- **Search API** (`example-search-api.ts`) - Advanced search with filters, facets, and highlighting
+- **Webhooks** (`example-webhook.ts`) - Webhook configuration with retry policies and custom headers
+- **Pagination** (`example-pagination-api.ts`) - Offset and cursor-based pagination with sorting
+
+### Documentation Pages
+- **Getting Started** (`get-started.ts`) - Introduction and quick setup guide
+- **Documentation Guide** (`documentation-guide.ts`) - Comprehensive documentation creation guide
+- **Configuration Files** (`configuration-files.ts`) - Complete configuration reference
 
 ## ⚙️ Configuration
 

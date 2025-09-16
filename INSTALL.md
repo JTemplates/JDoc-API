@@ -39,7 +39,7 @@ git --version
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/jdoc-api.git
+git clone https://github.com/Jtemplates/JDoc-API.git
 
 # Navigate to project directory
 cd jdoc-api

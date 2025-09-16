@@ -1,13 +1,12 @@
 export const headerConfig = {
   logo: {
-    text: "JDoc-API",
-    icon: "",
+    url: "/logo.webp",
   },
   options: [
 
   ],
   socialLinks: {
     linkedin: "https://www.linkedin.com/in/albrtaraya/",
-    github: "https://github.com/darthstack",
+    github: "https://github.com/JTemplates/JDoc-API",
   },
 }
